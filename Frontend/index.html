@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>School Event Noticeboard</title>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            #student-details {
+                background-color: #e74d3c27;
+                color: #f4f7f8;
+                padding: 10px;
+                text-align: center;
+                font-weight: bold;
+                opacity: 1;                
+            }
+            ol {
+                text-decoration: none;
+                list-style: none;
+             }
+        </style>
+    </head>
+  
+    <body>
+        <div class="main">
+        <div id="student-details">
+            <h1 class="top-header">Student Details</h1>
+            <marquee behaviour="scroll">
+                <div id="students">
+                <div class="details">Thabo Jumbe 202406168</div>
+                <div class="details">Joyce Gondwe 202410082</div>
+                <div class="details">Andrew Kalengo 202406795</div>
+                <div class="details">Joel Nduba 202408068</div>
+                <div class="details">Antonette Kapinga 202401120</div>
+                <div class="details">Maseba Neo 202407198</div>
+                <div class="details">Foster Namukanzye 202407636</div>
+                <div class="details">Nathan Kamfwa 202408447</div>              
+                <div class="details">Henry Mapulanga 202402976</div>
+                <div class="details">Kangwa Kapenda 202410254</div>
+                <div class="details">Emmanuel Njunga 202301847</div>
+                <div class="details">Josephat Lungu 202403000</div>
+                <div class="details">Ezekiel Judge 202410125</div>
+                <div class="details">Sylvester Chansa 202406183</div>
+                </div>
+            </marquee>
+        </div>
+        
+
+        <header>
+        <img src="images/Z LOGO.jpg" alt="Zambian coat of arms">
+        <span style="font-size: 24px; font-weight: bold;">
+        INDEPENDENCE DAY SCHOOL EVENT (2025)
+        </span>
+        <img src="images/MU LOGO.jpg" alt="MU LOGO">
+        <marquee
+            behavior="Alternate">Don't miss out!
+        </marquee>
+        </header>
+        </div>
+
+        <nav>
+            <ul>
+                <li class="agenda101"><a href="#agenda" >Agenda</a></li>
+                <li class="speaker101"><a href="#speaker">Speakers</a></li>
+                <li class="register101"><a href="#form">Register</a></li>
+                <li class="home101"><a href="#">Home</a></li>                
+            </ul>
+        </nav>
+
+        <main>
+            <section>
+                <h2>Event Preview</h2>        
+                <video controls width="600" poster="images/video-poster.jpg">
+                    <source src="media/introvideo.MP4" type="video/MP4">
+                    Your browser does not support the video tag. Here is a <a href="media/introvideo.MP4">link to the video</a> instead.
+                </video>
+                <p class="video-summary"><strong>Video Summary:</strong> A quick welcome from Joyce announcing the event details and encouraging registration.</p>
+            </section>
+
+            <section id="agenda">
+                <h2>Agenda</h2>
+                <ul>
+                    <li>Opening Ceremony</li>
+                    <li>Keynote Speech</li>
+                    <li>Colour Fest</li>
+                    <li>Lunch Break</li>
+                    <li>Traditional Dancing</li>
+                    <li>Munkoyo Drinking Competition</li>
+                    <li>Closing Remarks & Prizes</li>
+                </ul>
+            </section>
+
+            <section id="schedule">
+                <h2>Event Schedule</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Activity</th>
+                                <th>Venue</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:30</td>
+                                <td>Opening Ceremony</td>
+                                <td>Graduation Square</td>
+                            </tr>
+                            <tr>
+                                <td>10:00</td>
+                                <td>Keynote Speech</td>
+                                <td>Graduation Square</td>
+                            </tr>
+                            <tr>
+                                <td>11:00</td>
+                                <td>Colour Fest</td>
+                                <td>Football Grounds</td>
+                            </tr>
+                            <tr>
+                                <td>13:00</td>
+                                <td>Lunch Break</td>
+                                <td>New Dining Hall</td>
+                            </tr>
+                            <tr>
+                                <td>14:15</td>
+                                <td>Traditional Dancing</td>
+                                <td>Football Grounds</td>
+                            </tr>
+                            <tr>
+                                <td>16:00</td>
+                                <td>Munkoyo Drinking Competition</td>
+                                <td>Football Grounds</td>
+                            </tr>
+                            <tr>
+                                <td>18:00</td>
+                                <td>Closing Remarks & Prizes</td>
+                                <td>Multipurpose Hall</td>
+                            </tr>
+                        </tbody>
+                    </table>
+            </section>
+
+            <span style="margin-left: 90px;"><a href="./event.html">View more events...</a></span>
+
+            <section id="speaker">
+                <div class="speaker-text">
+                <h2 class="speaker-heading">Guest of honour</h2> 
+                <p><em>We are thrilled to welcome our Guest of Honour, a vibrant and self-motivated individual, Hon. Henry Mapulanga. </em></p>
+                </div>
+                <figure class="the-speaker">
+                    <img src="images/speaker.jpg" alt="Photo of our keynote speaker, Eng. Henry Mapulanga">
+                    <figcaption>Minister of Enjoyment, Hon. Henry Mapulanga</figcaption>
+                </figure>
+            </section>
+
+            <section class="form-container">
+                <div class="quote">
+                    <em>"From struggle came freedom, from unity came strength - Zambia rises because her People never stop believing..."</em>
+                </div>
+                <div  id="form">
+                    <h2>Register for the Event</h2>
+                    <form action="#" method="post">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email..." required><br>
+
+                        <label for="seats">Number of Seats:</label>
+                        <input type="number" id="seats" name="seats" min="1" max="10" placeholder="e.g. 2"><br>
+
+                        <label for="event-date">Preferred Date:</label>
+                        <input type="date" id="event-date" name="event-date"><br>
+
+                        <label for="event-time">Preferred Time:</label>
+                        <input type="time" id="event-time" name="event-time"><br>
+
+                        <button type="submit">Register Interest</button>
+                    </form>
+                </div>
+            </section>
+
+            <section>
+                <h3>Audio Reminder</h3>
+                <audio controls>
+                    <source src="media/outro.mp3" type="audio/mp3">
+                    Your browser does not support this audio element.
+                </audio>
+                <p><strong>Audio Summary: </strong>A friendly voice reminder about the event.</p>
+            </section>
+
+        </main>
+    
+        <footer>
+            <p>&copy; 2025 | <a href="#top">Back to Top</a></p>
+        </footer>
+    
+    </body>
+</html>
